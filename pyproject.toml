@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "betterDisplay"
-version = "1.0.4"
+version = "1.0.3"
 description = "A python package to add customisation to the print."
 readme = "README.md"
 requires-python = ">=3.9"
