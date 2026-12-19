@@ -48,6 +48,8 @@ display.d_info("Here is some useful information.")
 
 ## Output examples
 
+images/
+
 - 🟢 `[SUCCESS]` Operation completed successfully!
 - 🟠 `[WARNING]` This action requires attention!
 - 🔴 `[ERROR]` Something went wrong!
