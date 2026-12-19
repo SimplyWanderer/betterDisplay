@@ -53,7 +53,7 @@ display.d_info("Here is some useful information.")
 - 🔴 `[ERROR]` Something went wrong!
 - 🔵 `[INFO]` Here is some useful information.
 
-![alt text](/src/images/displayExample.png)
+- ![alt text](/src/images/displayExample.png)
 
 ## Available functions
 
