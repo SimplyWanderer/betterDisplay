@@ -48,7 +48,7 @@ display.d_info("Here is some useful information.")
 
 ## Output examples
 
-images/
+![alt text](/src/images/displayExample.png)
 
 - 🟢 `[SUCCESS]` Operation completed successfully!
 - 🟠 `[WARNING]` This action requires attention!
@@ -57,12 +57,12 @@ images/
 
 ## Available functions
 
-| Function | Description |
-|---|---|
-| `d_success(text)` | Displays a success message in green. |
-| `d_warning(text)` | Displays a warning message in orange. |
-| `d_error(text)` | Displays an error message in red. |
-| `d_info(text)` | Displays an information message in blue. |
+| Function          | Description                              |
+| ----------------- | ---------------------------------------- |
+| `d_success(text)` | Displays a success message in green.     |
+| `d_warning(text)` | Displays a warning message in orange.    |
+| `d_error(text)`   | Displays an error message in red.        |
+| `d_info(text)`    | Displays an information message in blue. |
 
 ## Requirements
 
@@ -87,4 +87,4 @@ This project is licensed under the MIT License.
 
 ---
 
-*betterDisplay — Simple, colorful, and better console output.*
+_betterDisplay — Simple, colorful, and better console output._
