@@ -48,12 +48,12 @@ display.d_info("Here is some useful information.")
 
 ## Output examples
 
-![alt text](/src/images/displayExample.png)
-
 - 🟢 `[SUCCESS]` Operation completed successfully!
 - 🟠 `[WARNING]` This action requires attention!
 - 🔴 `[ERROR]` Something went wrong!
 - 🔵 `[INFO]` Here is some useful information.
+
+![alt text](/src/images/displayExample.png)
 
 ## Available functions
 
